@@ -86,9 +86,12 @@ this edit direction vector is scaled by a parameter gamma(γ) before adding the 
 
 To generate fine variations the output at some timestep (t) is saved in the initial run to generate coarse variation vector and is later used as the starting point for further reverse diffusion runs to generate fine variation vectors. Repeating this process ‘n’ times produces ‘n’ fine variation latent vectors which are then processed in a similar way as before and passed through the decoder to generate the corresponding attribute edits. The lower the selected timestep the finer the variations produced.
 
-### Editing Process
 
 <img src="https://github.com/user-attachments/assets/5a740bec-2a7d-428f-98bc-fa1507dbf7e5" width="100%"/>
+
+## How to run
+clone this repository in a folder locally on your system along with the clone of [stylegan2-pytorch](https://github.com/rosinality/stylegan2-pytorch) and rename this to stylegan2pytorch. Download the weight and dataset files from [weights](https://drive.google.com/drive/folders/1DXOIPllesQFLQuCfOnPbIiLS6kPVI8f-?usp=sharing) . Then run the makingEdits.py file that will prompt you to choose a model that is age hair smile eyeglasses and corresponding edit will be performed.
+
 
 ## Outputs
 
