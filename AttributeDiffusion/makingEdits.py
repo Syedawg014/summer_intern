@@ -6,10 +6,9 @@ import ops_native
 
 sys.modules['op'] = ops_native
 sys.modules['models.stylegan2.op'] = ops_native
-sys.path.insert(0, 'stylegan2-pytorch')
-sys.path.insert(0, 'encoder4editing')
 
-from model import Generator  
+from stylegan2pytorch import *
+from stylegan2pytorch.model import *
 from scheduler import LinearNoiseScheduler
 from modelArch import MLP
 from dataloader import DirectionDataset
